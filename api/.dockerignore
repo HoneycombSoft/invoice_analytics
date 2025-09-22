@@ -1,0 +1,13 @@
+node_modules/
+.cursor/
+.windsurfrules
+.npmrc
+npm-debug.log
+dist/
+.dockerignore
+Dockerfile
+.git
+.github
+.gitignore
+*.log
+*.md
